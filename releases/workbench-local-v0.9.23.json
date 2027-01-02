@@ -1,0 +1,37 @@
+{
+  "schema": "kombify.windows-binary-release.v1",
+  "product_id": "workbench-desktop",
+  "artifact_id": "windows-client-local",
+  "app_id": "io.kombify.workbench.local",
+  "variant": "local",
+  "channel": "stable",
+  "version": "0.9.23",
+  "source_sha": "e292ce9dbdbf71d2c71e813b9cf39ad946e83424",
+  "plan_digest": "sha256:47c91b9ea7a541d9cc532c97776c7c52ad56d8dc43433a3cfd87b1e550156b4c",
+  "release_id": "workbench-desktop@0.9.23+e292ce9dbdbf",
+  "repository_id": 1420602652,
+  "assets": [
+    {
+      "name": "kombify-Workbench-Local-0.9.23-x64.msi",
+      "sha256": "d52365dcd339da66bc8623c2158ce30bea4b49049a01a0c10de6e77283ef6deb",
+      "size": 345673728
+    },
+    {
+      "name": "kombify-workbench-local-update-x64.json",
+      "sha256": "51da15cb3aa5ee0f6b7ba86775cc13200c6d0b0252c2cf1101ac550e687c50a1",
+      "size": 587
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "98ed8621749dbb620ea98e570e456e4aef3c495b271035887644dc8ec6efc65a",
+      "size": 300
+    },
+    {
+      "name": "THIRD-PARTY-NOTICES.md",
+      "sha256": "cd21b3218cbbccb92865b1bf92a8343616965f367a23224228a9c978cc13ae01",
+      "size": 7690
+    }
+  ],
+  "publication_run_id": "53219971454",
+  "build_artifact_digest": "sha256:01724a527deeba317f41ac277cc37116889fb606ff5bcb4508ceacca213c4293"
+}
